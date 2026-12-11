@@ -1,6 +1,7 @@
-# EDA: [Nombre del Proyecto o Dataset]
+# Proyecto_EDA_PYTHON
 
-Breve descripción del propósito del análisis y la pregunta principal que busca responder (por ejemplo: identificar patrones de fuga de clientes, estacionalidad de ventas o anomalías en sensores).
+Este es un proyecto que he hecho para el master de Data & Analytics de ThePowerMBA, en esta ocasión he recibido unos archivos csv y xlsx para que los abra en Python y usando Numpy y Panda haga un análisis de los datos de ambos archivos.
+
 
 ## Hallazgos clave
 
