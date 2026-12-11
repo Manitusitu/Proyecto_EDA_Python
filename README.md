@@ -12,15 +12,9 @@ Este es un proyecto que he hecho para el master de Data & Analytics de ThePowerM
 ## Estructura del proyecto
 
 ```text
-├── data/
-│   ├── raw/                  # Datos originales (sin modificar)
-│   └── processed/            # Datos limpios o intermedios generados
-├── notebooks/
-│   └── 01_eda_exploracion.ipynb
-├── src/
-│   ├── data_cleaning.py      # Funciones de limpieza y transformación
-│   └── visualizations.py     # Funciones para generar gráficos
-├── reports/
-│   └── figures/              # Gráficos exportados (.png, .svg, .html)
-├── requirements.txt
-└── README.md
+├── archivos.py/              # Scripts de Python del análisis EDA, limpieza y gráficos
+│   ├── analisis_eda.ipynb    # Script principal de exploración
+├── datos_brutos/             # Archivos originales del dataset (CSV, Excel, JSON, etc.)
+│   ├── bank-additional.csv   # Archivo csv entregado para el analisis
+│   ├── customer-details.xlsx # Archivo excel entregado para el analisis
+└── README.md                 # Documentación del proyecto y resultados
