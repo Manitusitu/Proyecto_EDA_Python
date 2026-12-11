@@ -11,6 +11,7 @@ Este es un proyecto que he hecho para el master de Data & Analytics de ThePowerM
 │   ├── bank-additional.csv   # Archivo csv entregado para el analisis
 │   ├── customer-details.xlsx # Archivo excel entregado para el analisis
 └── README.md                 # Documentación del proyecto y resultados
+```
 
 ## Limpieza y preprocesamiento
 
